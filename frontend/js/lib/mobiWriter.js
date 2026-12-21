@@ -247,7 +247,7 @@
     bookTitleLength,
     locale,
     textRecordsCount,
-    imageRecordsCount,
+    imageRecordsCount
   ) {
     imageRecordsCount = imageRecordsCount || 0;
     var header = Utils.createByteArray(MOBI_HEADER_SIZE);
@@ -653,7 +653,7 @@
     mobiBook,
     filename,
     skipDownload,
-    imageRecords,
+    imageRecords
   ) {
     this.textRecords_ = [];
     imageRecords = imageRecords || [];
@@ -674,7 +674,7 @@
     }
 
     var palmDatabaseHeader = new PalmDatabaseHeader(
-      this.textRecords_.length + imageRecords.length + 2,
+      this.textRecords_.length + imageRecords.length + 2
     );
     var palmDocHeader = new PalmDocHeader();
     var mobiHeader = new MobiHeader();
@@ -703,7 +703,7 @@
         titleBytes.length,
         1033, // Locale (English US)
         this.textRecords_.length,
-        imageRecords.length,
+        imageRecords.length
       )
     ) {
       return { success: false, error: "Error creating MOBI header" };
@@ -713,7 +713,7 @@
     var record0 = Utils.concatByteArrays(
       palmDocHeader.data(),
       mobiHeader.data(),
-      exthHeader.data(),
+      exthHeader.data()
     );
 
     // Add padded book title

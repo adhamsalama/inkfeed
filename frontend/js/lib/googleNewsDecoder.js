@@ -135,7 +135,7 @@ function decodeGoogleNewsUrl(sourceUrl, callback) {
                 onError("Failed to fetch data attributes from Google News");
               }
             },
-            onError,
+            onError
           );
         }
       },
@@ -152,9 +152,9 @@ function decodeGoogleNewsUrl(sourceUrl, callback) {
               onError("Failed to fetch data attributes from Google News");
             }
           },
-          onError,
+          onError
         );
-      },
+      }
     );
   }
 
@@ -204,7 +204,7 @@ function decodeGoogleNewsUrl(sourceUrl, callback) {
             onError("Failed to parse response: " + parseErr.message);
           }
         },
-        onError,
+        onError
       );
     } catch (e) {
       onError("Error in decodeUrl: " + e.message);
@@ -234,11 +234,11 @@ function decodeGoogleNewsUrl(sourceUrl, callback) {
         },
         function (error) {
           callback(error, null);
-        },
+        }
       );
     },
     function (error) {
       callback(error, null);
-    },
+    }
   );
 }

@@ -160,3 +160,16 @@ function fetchUrl(url, callback) {
     callback(e, null);
   }
 }
+
+// Old Kindle browsers cannot parse "text/html" with DOMParser
+function parseHtmlDocument(html) {
+    var doc = null;
+    try {
+        if (window.DOMParser) { doc = new DOMParser().parseFromString(html, "text/html"); }
+    } catch (e) {}
+    if (!doc || !doc.documentElement) {
+        doc = document.implementation.createHTMLDocument("");
+        doc.documentElement.innerHTML = html;
+    }
+    return doc;
+}

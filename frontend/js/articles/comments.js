@@ -342,13 +342,7 @@ var CommentsViewer = {
 
                 try {
                     // Readability fallback for non-Reddit/non-HN pages
-                    var doc;
-                    if (window.DOMParser) {
-                        doc = new DOMParser().parseFromString(responseText, "text/html");
-                    } else {
-                        doc = document.createElement("div");
-                        doc.innerHTML = responseText;
-                    }
+                    var doc = parseHtmlDocument(responseText);
                     var reader = new Readability(doc);
                     var extractedContent = reader.parse();
                     if (extractedContent && extractedContent.content) {
