@@ -73,16 +73,20 @@ body.dark-mode {
 }
 
 a {
+  color: #000;
   color: var(--color-link);
 }
 
 a:visited {
+  color: #444;
   color: var(--color-link-visited);
 }
 
 body {
   font-family: Georgia, serif;
+  background-color: #fff;
   background-color: var(--color-bg);
+  color: #000;
   color: var(--color-text);
   line-height: 1.5;
   padding: 10px;
@@ -94,7 +98,9 @@ body {
 }
 
 .backend-banner {
+  background-color: #f5f5f5;
   background-color: var(--color-bg-subtle);
+  border-bottom: 1px solid #ccc;
   border-bottom: 1px solid var(--color-border);
   padding: 8px 12px;
   display: flex;
@@ -116,6 +122,7 @@ body {
 h1 {
   font-size: 1.4em;
   margin-bottom: 15px;
+  border-bottom: 2px solid #000;
   border-bottom: 2px solid var(--color-border-strong);
   padding-bottom: 5px;
 }
@@ -128,7 +135,9 @@ h2 {
 .controls {
   margin-bottom: 10px;
   padding: 6px 8px;
+  border: 1px solid #000;
   border: 1px solid var(--color-border-strong);
+  background-color: #f5f5f5;
   background-color: var(--color-bg-subtle);
 }
 
@@ -158,7 +167,9 @@ button {
   font-family: inherit;
   font-size: 1em;
   padding: 8px 15px;
+  background-color: #000;
   background-color: var(--color-btn-primary-bg);
+  color: #fff;
   color: var(--color-btn-primary-text);
   border: none;
   cursor: pointer;
@@ -166,21 +177,28 @@ button {
 }
 
 button:active {
+  background-color: #333;
   background-color: var(--color-btn-hover-bg);
 }
 
 button.secondary {
+  background-color: #fff;
   background-color: var(--color-btn-secondary-bg);
+  color: #000;
   color: var(--color-btn-secondary-text);
+  border: 2px solid #000;
   border: 2px solid var(--color-btn-secondary-border);
 }
 
 button.secondary:active {
+  background-color: #ddd;
   background-color: var(--color-btn-secondary-hover-bg);
 }
 
 button.secondary.btn-active {
+  background-color: #000;
   background-color: var(--color-btn-active-bg);
+  color: #fff;
   color: var(--color-btn-active-text);
 }
 
@@ -190,8 +208,11 @@ input[type="password"] {
   font-family: inherit;
   font-size: 1em;
   padding: 8px;
+  border: 2px solid #000;
   border: 2px solid var(--color-input-border);
+  background-color: #fff;
   background-color: var(--color-input-bg);
+  color: #000;
   color: var(--color-input-text);
   width: 100%;
   margin-bottom: 10px;
@@ -253,13 +274,13 @@ input[type="password"] {
 
 .article-item {
   padding: 10px 0;
+  border-bottom: 1px solid #ccc;
   border-bottom: 1px solid var(--color-border);
   cursor: pointer;
 }
 
 .article-title-row {
   display: -webkit-box;
-  display: -webkit-flex;
   display: flex;
   -webkit-box-align: baseline;
   -webkit-align-items: baseline;
@@ -274,17 +295,20 @@ input[type="password"] {
 .article-title {
   font-size: 1.1em;
   font-weight: bold;
+  color: #000;
   color: var(--color-text);
   text-decoration: none;
   cursor: pointer;
 }
 
 .article-title:active {
+  background-color: #ddd;
   background-color: var(--color-btn-secondary-hover-bg);
 }
 
 .article-meta {
   font-size: 0.85em;
+  color: #444;
   color: var(--color-text-muted);
   white-space: nowrap;
   -webkit-flex-shrink: 0;
@@ -294,6 +318,7 @@ input[type="password"] {
 .article-description {
   font-size: 0.95em;
   margin-top: 5px;
+  color: #333;
   color: var(--color-text-secondary);
 }
 
@@ -302,6 +327,7 @@ input[type="password"] {
   font-weight: bold;
   margin-top: 10px;
   padding: 6px 0;
+  border-bottom: 1px solid #ccc;
   border-bottom: 1px solid var(--color-border);
   min-height: 1em;
 }
@@ -313,8 +339,10 @@ body.bold-text {
 .article-content {
   display: none;
   padding: 15px;
+  border: 1px solid #000;
   border: 1px solid var(--color-border-strong);
   margin-top: 15px;
+  background-color: #fafafa;
   background-color: var(--color-bg-article);
 }
 
@@ -352,7 +380,9 @@ body.bold-text {
 
 .error {
   padding: 15px;
+  background-color: #f5f5f5;
   background-color: var(--color-bg-subtle);
+  border: 2px solid #000;
   border: 2px solid var(--color-border-strong);
   margin: 10px 0;
 }
@@ -451,7 +481,9 @@ body.bold-text {
 .saved-feeds-section {
   margin-top: 15px;
   padding: 10px;
+  border: 1px solid #ccc;
   border: 1px solid var(--color-border);
+  background-color: #f9f9f9;
   background-color: var(--color-bg-panel);
 }
 
@@ -478,7 +510,9 @@ body.bold-text {
 }
 
 .article-item.selected {
+  background-color: #e7f3ff;
   background-color: var(--color-selection-bg);
+  border-left: 4px solid #007bff;
   border-left: 4px solid var(--color-selection-border);
 }
 
@@ -489,6 +523,7 @@ body.bold-text {
 
 .saved-feed-item {
   padding: 8px 0;
+  border-bottom: 1px solid #eee;
   border-bottom: 1px solid var(--color-border-faint);
   display: flex;
   justify-content: space-between;
@@ -503,18 +538,22 @@ body.bold-text {
   flex: 1;
   text-decoration: underline;
   cursor: pointer;
+  color: #000;
   color: var(--color-text);
 }
 
 .saved-feed-link:active {
+  background-color: #ddd;
   background-color: var(--color-btn-secondary-hover-bg);
 }
 
+@supports (column-count: 2) {
 #suggested-feeds-container,
 #groups-container,
 #favorites-container {
   column-count: 2;
   column-gap: 20px;
+}
 }
 
 .suggested-feeds-section-block {
@@ -526,7 +565,9 @@ body.bold-text {
   padding: 8px 0 4px 0;
   font-weight: bold;
   font-size: 1.3em;
+  color: #444;
   color: var(--color-text-muted);
+  border-bottom: 2px solid #ccc;
   border-bottom: 2px solid var(--color-border);
   margin-top: 10px;
   list-style: none;
@@ -535,7 +576,9 @@ body.bold-text {
 .suggested-feeds-category {
   margin: 12px 0 4px 0;
   font-size: 0.95em;
+  color: #444;
   color: var(--color-text-muted);
+  border-bottom: 1px solid #ddd;
   border-bottom: 1px solid var(--color-border-light);
   padding-bottom: 4px;
   display: flex;
@@ -614,6 +657,7 @@ body.bold-text {
   left: 0;
   width: 100%;
   height: 100%;
+  background-color: #fff;
   background-color: var(--color-bg);
   z-index: 1000;
   overflow-y: auto;
@@ -631,12 +675,14 @@ body.bold-text {
   align-items: center;
   margin-bottom: 15px;
   padding-bottom: 10px;
+  border-bottom: 2px solid #000;
   border-bottom: 2px solid var(--color-border-strong);
 }
 
 .settings-section {
   margin-bottom: 15px;
   padding-bottom: 15px;
+  border-bottom: 1px solid #ccc;
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -648,13 +694,16 @@ body.bold-text {
 .settings-description {
   margin-top: 8px;
   font-size: 0.85em;
+  color: #555;
   color: var(--color-text-dim);
 }
 
 #font-preview {
   margin-top: 8px;
   font-size: 0.95em;
+  color: #444;
   color: var(--color-text-muted);
+  border-left: 3px solid #ccc;
   border-left: 3px solid var(--color-border);
   padding-left: 8px;
 }
@@ -665,6 +714,7 @@ body.bold-text {
 }
 
 .hn-comment {
+  border-left: 2px solid #ccc;
   border-left: 2px solid var(--color-border);
   padding-left: 6px;
   margin-bottom: 10px;
@@ -683,6 +733,7 @@ body.bold-text {
   font-family: monospace;
   font-size: 0.9em;
   padding: 0 2px;
+  color: #666;
   color: var(--color-text-comment);
 }
 
@@ -692,6 +743,7 @@ body.bold-text {
 
 .hn-date {
   font-size: 0.8em;
+  color: #888;
   color: var(--color-text-faint);
 }
 
@@ -705,6 +757,7 @@ body.bold-text {
 }
 
 .hn-deleted {
+  color: #999;
   color: var(--color-text-deleted);
   font-style: italic;
 }
