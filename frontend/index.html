@@ -14,7 +14,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Lora&family=Merriweather&family=Open+Sans&family=Roboto&family=Roboto+Mono&family=Source+Serif+4&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./css/style.css">
-    <script src="https://cdn.jsdelivr.net/npm/@mozilla/readability@0.5.0/Readability.min.js"></script>
+    <!-- Readability 0.4+ uses syntax that old Kindle browsers cannot parse -->
+    <script>document.write('<script src="https://cdn.jsdelivr.net/npm/@mozilla/readability@' + (window.CSS && window.CSS.supports ? '0.5.0/Readability.min.js' : '0.3.0/Readability.js') + '"><\/script>');</script>
     <script type="text/javascript" src="https://stuk.github.io/jszip/dist/jszip.js"></script>
 
     <script type="text/javascript" src="//stuk.github.io/jszip-utils/dist/jszip-utils.js"></script>
@@ -244,6 +245,7 @@
     </div>
 
     <!-- Existing lib -->
+    <script src="./js/lib/polyfills.js"></script>
     <script src="./js/lib/utils.js"></script>
     <script src="./js/lib/googleNewsDecoder.js"></script>
     <script src="./js/lib/mobiWriter.js"></script>

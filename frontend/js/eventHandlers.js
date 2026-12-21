@@ -28,16 +28,7 @@
                             var commentsHtml = "";
                             if (!error && htmlText) {
                                 try {
-                                    var doc;
-                                    if (window.DOMParser) {
-                                        doc = new DOMParser().parseFromString(
-                                            htmlText,
-                                            "text/html"
-                                        );
-                                    } else {
-                                        doc = document.createElement("div");
-                                        doc.innerHTML = htmlText;
-                                    }
+                                    var doc = parseHtmlDocument(htmlText);
                                     var reader = new Readability(doc);
                                     var parsed = reader.parse();
                                     if (parsed && parsed.content) {
@@ -92,16 +83,7 @@
                         var commentsHtml = "";
                         if (!error && htmlText) {
                             try {
-                                var doc;
-                                if (window.DOMParser) {
-                                    doc = new DOMParser().parseFromString(
-                                        htmlText,
-                                        "text/html"
-                                    );
-                                } else {
-                                    doc = document.createElement("div");
-                                    doc.innerHTML = htmlText;
-                                }
+                                var doc = parseHtmlDocument(htmlText);
                                 var reader = new Readability(doc);
                                 var parsed = reader.parse();
                                 if (parsed && parsed.content) {

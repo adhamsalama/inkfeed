@@ -29,13 +29,7 @@ var ArticleFetcher = {
                 }
 
                 try {
-                    var doc;
-                    if (window.DOMParser) {
-                        doc = new DOMParser().parseFromString(htmlText, "text/html");
-                    } else {
-                        doc = document.createElement("div");
-                        doc.innerHTML = htmlText;
-                    }
+                    var doc = parseHtmlDocument(htmlText);
 
                     var reader = new Readability(doc);
                     var extractedArticle = reader.parse();
@@ -159,13 +153,7 @@ function fetchFullArticle() {
             }
 
             try {
-                var doc;
-                if (window.DOMParser) {
-                    doc = new DOMParser().parseFromString(htmlText, "text/html");
-                } else {
-                    doc = document.createElement("div");
-                    doc.innerHTML = htmlText;
-                }
+                var doc = parseHtmlDocument(htmlText);
 
                 // Use Mozilla Readability to extract the article content
                 var reader = new Readability(doc);
