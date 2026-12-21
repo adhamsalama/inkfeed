@@ -19,7 +19,7 @@ var ArticleSelectionManager = {
             ArticleSelectionState.inSelectionMode = true;
 
             document.getElementById("normal-nav-buttons").style.display = "none";
-            document.getElementById("selection-nav-buttons").style.display = "flex";
+            document.getElementById("selection-nav-buttons").style.display = "";
 
             var actionBtn = document.getElementById("selection-action-btn");
             if (actionBtn) {
